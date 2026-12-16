@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fff0f5" />
+  <meta name="description" content="A little love letter, made just for you." />
+  <title>A Little Something for You 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div><div class="sparkle sparkle-three">♡</div>
+  <main class="page-shell">
+    <header class="topline"><span class="tiny-heart">♥</span> A LITTLE NOTE FOR MY FAVOURITE PERSON <span class="tiny-heart">♥</span></header>
+
+    <section class="intro" id="intro">
+      <div class="eyebrow">a tiny surprise, just for you</div>
+      <h1>Hey, <span>beautiful!</span></h1>
+      <p class="intro-copy">I made a little corner of the internet<br>just to remind you how loved you are.</p>
+      <div class="doodle-row" aria-hidden="true"><span>🌷</span><span>💗</span><span>🧸</span><span>💌</span><span>🌷</span></div>
+      <button class="primary-button" id="openLetter">Open your little surprise <span>♡</span></button>
+      <p class="hint">psst… tap the envelope 💌</p>
+    </section>
+
+    <section class="letter-section hidden" id="letterSection" aria-live="polite">
+      <div class="letter-heading">Something from my heart <span>♡</span></div>
+      <article class="letter-card">
+        <div class="card-tape"></div>
+        <div class="letter-date">A little note, made with love</div>
+        <div class="letter-content">
+          <p class="salutation">My love,</p>
+          <p>Being with you has taught me so much about love. I've learned how to laugh with you, cry with you, fear losing someone, and experience the happiness of having someone so special in my life.</p>
+          <p>I've learned not just how to love, but also how to express it, show it, and make someone feel it.</p>
+          <p>You've taught me that love isn't just about the beautiful moments; it's also about standing together through the difficult ones, understanding each other, and choosing each other every single day.</p>
+          <p>I don't know what life has planned for us, but I know one thing: meeting you has given me so many feelings and memories that I'll always cherish.</p>
+          <p>Thank you for being my happiness, my comfort, and my favourite person. I love you, more than words can ever explain.</p>
+          <p class="signoff">Always yours, <span>♡</span></p>
+        </div>
+        <div class="corner-flower">✿</div>
+      </article>
+
+      <section class="little-things">
+        <h2>Things you taught my heart</h2>
+        <div class="lesson-grid">
+          <div class="lesson"><span>😂</span><b>To laugh</b><small>even at the silliest things</small></div>
+          <div class="lesson"><span>🥹</span><b>To be soft</b><small>and not hide every tear</small></div>
+          <div class="lesson"><span>🫶</span><b>To cherish</b><small>the joy of having you</small></div>
+          <div class="lesson"><span>💌</span><b>To show love</b><small>not just feel it quietly</small></div>
+        </div>
+      </section>
+
+      <section class="memory-box">
+        <div class="memory-icon">📸</div>
+        <h2>Our little memories</h2>
+        <p>Add a favourite photo of you two here. It stays on this page while it's open; add the image file to the website folder if you want it included in your published link.</p>
+        <label class="upload-button" for="photoUpload">Choose a photo</label>
+        <input id="photoUpload" type="file" accept="image/*" hidden />
+        <div class="photo-preview" id="photoPreview"><span>your favourite moment goes here ♡</span></div>
+      </section>
+
+      <section class="question-card">
+        <div class="question-hearts">♡ ♡ ♡</div>
+        <p class="question-kicker">one tiny question…</p>
+        <h2>Will you stay<br><em>with me forever?</em></h2>
+        <p class="question-note">I still want a thousand ordinary days with you.</p>
+        <div class="answer-row">
+          <button class="yes-button" id="yesButton">Yes, my love! 💗</button>
+          <button class="maybe-button" id="maybeButton">I need a hug first 🥺</button>
+        </div>
+        <p class="answer-message" id="answerMessage" aria-live="polite"></p>
+      </section>
+
+      <footer class="footer-note">Made with a little love, and a lot of you. <span>♥</span></footer>
+    </section>
+
+    <aside class="music-panel">
+      <div class="music-copy"><span class="music-note">♫</span><div><b>Add our song</b><small>Choose an audio file from your device</small></div></div>
+      <label class="music-upload" for="musicUpload">Add music</label>
+      <input id="musicUpload" type="file" accept="audio/*" hidden />
+      <audio id="audioPlayer" controls class="audio-player" hidden></audio>
+    </aside>
+    <p class="privacy-note">Your music and photo are selected locally in your browser. They are not uploaded anywhere.</p>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
